@@ -10,6 +10,8 @@ This page separates reproducible analysis exercises from planned platform implem
 | [Analytics Mini Projects](https://github.com/liban-yusuf/analytics-mini-projects) | Three focused SQL/Python exercises | Runnable examples documented |
 | [Microsoft Fabric Bank Analytics](https://github.com/liban-yusuf/microsoft-fabric-bank-analytics) | Fabric pipeline, Lakehouse and Power BI design assets | **Implementation blueprint — not deployed** |
 
+| [Power BI practice cases](powerbi/cases/README.md) | Retail pricing, marketing performance and staffing/operations | **Synthetic data and SQLite checks verified; TMDL draft; PBIX/dashboard not yet built or tested** |
+
 ## How to review a project
 
 1. Read the business question and data description in the project's README.

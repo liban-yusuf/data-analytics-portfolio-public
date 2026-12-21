@@ -1,0 +1,4 @@
+SELECT COUNT(*) AS rows, COUNT(DISTINCT LineID) AS unique_lines, COUNT(DISTINCT OrderID) AS orders, SUM(Quantity) AS units, SUM(Quantity*UnitPriceCents)/100.0 AS revenue_nok, SUM(Quantity*(UnitPriceCents-UnitCostCents))/100.0 AS gross_margin_nok FROM FactSales;
+SELECT substr(SaleDate,1,7) AS month, COUNT(DISTINCT OrderID) AS orders, SUM(Quantity) AS units, ROUND(SUM(Quantity*UnitPriceCents)/100.0,2) AS revenue_nok, ROUND(SUM(Quantity*(UnitPriceCents-UnitCostCents))/100.0,2) AS gross_margin_nok FROM FactSales GROUP BY 1 ORDER BY 1;
+SELECT COUNT(*) AS invalid_rows FROM FactSales WHERE Quantity<=0 OR UnitPriceCents<0 OR UnitCostCents<0;
+SELECT COUNT(*) AS orphan_rows FROM FactSales f LEFT JOIN DimProduct p ON f.ProductID=p.ProductID LEFT JOIN DimStore s ON f.StoreID=s.StoreID LEFT JOIN DimDate d ON f.SaleDate=d.SaleDate WHERE p.ProductID IS NULL OR s.StoreID IS NULL OR d.SaleDate IS NULL;

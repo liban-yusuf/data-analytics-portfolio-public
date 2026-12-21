@@ -3,7 +3,7 @@
 This is a public-safe selection from Liban Yusuf's Data Analytics learning work, organised under the **April–October 2026** technical chapter. All example data is synthetic; the stated chapter is not a backdated commit history.
 
 ## If you have two minutes
-Start with the [homepage](README.md). For two complete and independently readable SQL studies, open [Revenue](https://github.com/libana3012-pixel/Sales-Revenue-Analysis) and [Customer Sales](https://github.com/libana3012-pixel/Customer-Sales-Analysis).
+Start with the [homepage](README.md). For two complete and independently readable SQL studies, open [Revenue](https://github.com/liban-yusuf/Sales-Revenue-Analysis) and [Customer Sales](https://github.com/liban-yusuf/Customer-Sales-Analysis).
 
 ## Choose an area
 | Question | Study | What you will see |
@@ -11,7 +11,7 @@ Start with the [homepage](README.md). For two complete and independently readabl
 | How do we measure customer return fairly? | [Cohorts](projects/customer-cohorts/README.md) · [Results](projects/customer-cohorts/RESULTS.md) | First-purchase groups and incomplete follow-up |
 | How can errors be caught before a dashboard? | [Data quality](projects/data-quality/README.md) | Valid and intentionally invalid CSVs, checks and unit tests |
 | Do Python and SQL figures agree? | [Sales verification](python/README.md) | Independent sample check |
-| What is planned for reporting? | [Power BI](powerbi/README.md) | Design and draft DAX, not a finished report |
+| How can we turn data into reporting? | [Power BI practice cases](powerbi/cases/README.md) | Synthetic datasets, SQL reconciliation and model scripts; report builds pending |
 | What could an end-to-end platform look like? | [Fabric](fabric/README.md) | Architecture plan, not a deployed pipeline |
 
 ## Reproduce

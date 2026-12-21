@@ -1,4 +1,9 @@
-# Power BI — next build
+# Power BI — practice roadmap
+
+## New December 2026 cases
+[Start here: retail pricing, marketing performance and staffing/operations](cases/README.md). Files include synthetic datasets, SQL checks and draft TMDL models. No completed PBIX or deployment is claimed.
+
+## Earlier implementation plan
 **Status: implementation plan, not a finished Power BI report.**
 
 ## The question

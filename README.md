@@ -24,6 +24,9 @@ This collection shows my technical progression after the marketing-focused learn
 
 **Separate repositories:** [Bank Fraud Analysis](https://github.com/liban-yusuf/bank-fraud-analysis), [Microsoft Fabric Bank Analytics](https://github.com/liban-yusuf/microsoft-fabric-bank-analytics), and [Analytics Mini Projects](https://github.com/liban-yusuf/analytics-mini-projects). Original project files remain in this repository as an archive; no files have been deleted.
 
+## New learning cases — Power BI (December 2026)
+Three [new Power BI practice cases](powerbi/cases/README.md) are ready for hands-on implementation: retail pricing, marketing performance and staffing operations. Synthetic source data, SQL controls and draft self-contained TMDL model scripts are available. The data checks have been run; the actual Power BI Desktop reports have **not** yet been built or tested.
+
 ## Featured project — Financial Risk
 
 [**Bank Fraud Detection (SQL + Python)**](https://github.com/liban-yusuf/bank-fraud-analysis): synthetic transaction risk scoring, chargeback proxy evaluation and automated tests. This is a reproducible learning exercise, not a production fraud system.
@@ -80,7 +83,7 @@ Business question → relational data / SQL → Python checks
 | SQL | SQLite, joins, aggregations, window functions | Reproducible public cases |
 | Python | CSV, cohort logic, reconciliation, unittest | Source code and tests included |
 | Data quality | Duplicate detection, reference/value checks, CI | Automated workflow included |
-| Power BI / DAX / Power Query | [Implementation plan](powerbi/README.md) | Draft design; no completed PBIX claimed |
+| Power BI / DAX / Power Query | [Practice cases and implementation plans](powerbi/cases/README.md) | Synthetic data and SQL controls verified; model scripts prepared, Desktop report testing pending |
 | Microsoft Fabric | [Architecture plan](fabric/README.md) | Proposed future build; not deployed |
 | Earlier business background | GA4, GTM, SEO, Excel | [Marketing Analytics chapter](https://github.com/liban-yusuf/Marketing-Analytics-Portfolio) |
 

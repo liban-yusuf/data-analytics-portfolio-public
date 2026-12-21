@@ -1,0 +1,13 @@
+﻿ProductID,Category,ProductName,BasePriceNOK,BaseCostNOK
+P01,Drikke,Produkt 01,19.9,12.0
+P02,Drikke,Produkt 02,29.9,18.4
+P03,Drikke,Produkt 03,39.9,25
+P04,Frukt og grønt,Produkt 04,24.9,15
+P05,Frukt og grønt,Produkt 05,34.9,22
+P06,Frukt og grønt,Produkt 06,44.9,28
+P07,Basisvarer,Produkt 07,17.9,11
+P08,Basisvarer,Produkt 08,29.9,19
+P09,Basisvarer,Produkt 09,59.9,41
+P10,Meieri,Produkt 10,22.9,14
+P11,Meieri,Produkt 11,34.9,24
+P12,Meieri,Produkt 12,49.9,31

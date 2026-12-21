@@ -1,0 +1,31 @@
+{
+  "retail": {
+    "rows": 3683,
+    "orders": 1500,
+    "units": 6013,
+    "revenue_nok": 199605.65,
+    "gross_profit_nok": 67777.05
+  },
+  "marketing": {
+    "rows": 1092,
+    "impressions": 3818981,
+    "clicks": 181105,
+    "sessions": 169201,
+    "conversions": 6832,
+    "spend_nok": 447540.26,
+    "attributed_revenue_nok": 4957970.17,
+    "experiment_conversions": {
+      "A": 70,
+      "B": 85
+    }
+  },
+  "operations": {
+    "required_hours": 32852,
+    "planned_hours": 34990,
+    "actual_hours": 36052,
+    "absence_hours": 1306,
+    "overtime_hours": 2368,
+    "demand_units": 37623,
+    "completed_units": 32446
+  }
+}

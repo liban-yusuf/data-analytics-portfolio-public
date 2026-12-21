@@ -1,0 +1,6 @@
+Syntetisk læringscase, ikke tidligere arbeid.
+Mål: bygg rapporten i Power BI Desktop og kontroller alle nøkkeltall.
+Alternativ 1: importer CSV-tabellene, bygg relasjonene og DAX-målene manuelt, følg Excel START.
+Alternativ 2: i en NY TOM Power BI Desktop-rapport, åpne TMDL-visning, lim inn MODEL_TMDL_view.txt, trykk Apply. Scriptet erstatter hele modellen, så IKKE bruk i eksisterende rapport. Verifiser import, relasjoner og tall; dette er ikke kjørt i Power BI Desktop her.
+Kilde til TMDL-metode: https://learn.microsoft.com/en-us/power-bi/create-reports/tutorial-end-to-end-power-bi
+CSV og SQL kontroller klar, PBIX/dashboard ikke ferdig.

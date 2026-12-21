@@ -6,8 +6,8 @@ This portfolio groups work by business problem rather than by programming langua
 [Bank Fraud Detection](projects/bank-fraud/README.md): transparent transaction triage using SQLite, Python, and unit tests. Start with the business question, then inspect the scoring rules, run the script, and explain false positives versus missed cases.
 
 ## 2 — Customer and commercial analytics
-- [Customer Sales Analysis](https://github.com/libana3012-pixel/Customer-Sales-Analysis): joins, customer segmentation and repeat purchase.
-- [Sales Revenue Analysis](https://github.com/libana3012-pixel/Sales-Revenue-Analysis): sales KPIs and reconciliation.
+- [Customer Sales Analysis](https://github.com/liban-yusuf/Customer-Sales-Analysis): joins, customer segmentation and repeat purchase.
+- [Sales Revenue Analysis](https://github.com/liban-yusuf/Sales-Revenue-Analysis): sales KPIs and reconciliation.
 - [Customer Cohorts](projects/customer-cohorts/README.md): retention-window logic.
 
 ## 3 — Data reliability
@@ -15,10 +15,13 @@ This portfolio groups work by business problem rather than by programming langua
 - [Python Sales Cross-check](python/README.md): independently verify reported figures.
 
 ## 4 — Marketing analytics
-[Marketing Analytics Portfolio](https://github.com/libana3012-pixel/Marketing-Analytics-Portfolio): measurement planning, campaign metrics, and organic search.
+[Marketing Analytics Portfolio](https://github.com/liban-yusuf/Marketing-Analytics-Portfolio): measurement planning, campaign metrics, and organic search.
 
 ## 5 — Microsoft Fabric (planned)
 [Fabric Bank Transaction Analytics blueprint](projects/fabric-bank-analytics/README.md): proposed ingestion pipeline, Lakehouse structure, SQL transformations and Power BI report. **Design only; not deployed or tested in Fabric.**
+
+## 6 — Power BI practice cases (December 2026)
+[Three new cases](powerbi/cases/README.md): retail pricing, marketing performance and staffing analytics with synthetic datasets, verified SQLite controls and draft TMDL/DAX models. **Reports are not yet built or tested in Power BI Desktop.**
 
 ## Recommended review order
 1. Read each README's business question and conclusions.
