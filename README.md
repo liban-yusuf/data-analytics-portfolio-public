@@ -1,8 +1,6 @@
 # Liban Yusuf | Data Analytics Portfolio
 
-[Complete project workflow](WORKFLOW.md)
-
-[How the work was carried out, with tools and calculations](WORKFLOW.md)
+[Project workflow](WORKFLOW.md)
 ### SQL · Python · Data Quality · Business Intelligence
 
 [![Portfolio checks](https://github.com/liban-yusuf/data-analytics-portfolio-public/actions/workflows/verify.yml/badge.svg)](https://github.com/liban-yusuf/data-analytics-portfolio-public/actions/workflows/verify.yml)
@@ -25,7 +23,15 @@ This collection shows my technical progression after the marketing-focused learn
 **Separate repositories:** [Bank Fraud Analysis](https://github.com/liban-yusuf/bank-fraud-analysis), [Microsoft Fabric Bank Analytics](https://github.com/liban-yusuf/microsoft-fabric-bank-analytics), and [Analytics Mini Projects](https://github.com/liban-yusuf/analytics-mini-projects). Original project files remain in this repository as an archive; no files have been deleted.
 
 ## New learning cases — Power BI (December 2026)
-Three [new Power BI practice cases](powerbi/cases/README.md) are ready for hands-on implementation: retail pricing, marketing performance and staffing operations. Synthetic source data, SQL controls and draft self-contained TMDL model scripts are available. The data checks have been run; the actual Power BI Desktop reports have **not** yet been built or tested.
+Three AI-assisted synthetic case studies now include independently checked SQL results, reproducible Python visuals and decision recommendations. The Power BI Desktop reports and DAX remain **not yet tested**.
+
+| Case | Key finding | Evidence |
+| --- | --- | --- |
+| Retail pricing | Oct–Nov revenue increased NOK 1,747 while gross profit fell NOK 437 | [Findings and charts](powerbi/cases/01-retail-pricing/CASE-FINDINGS.md) |
+| Marketing | Paid ROAS 5.48x; A/B difference inconclusive (p=0.216) | [Findings and charts](powerbi/cases/02-marketing-performance/CASE-FINDINGS.md) |
+| Staffing | 9.74% excess aggregate coverage; adverse test identifies 10 unmet hours | [Findings and charts](powerbi/cases/03-staffing-operations/CASE-FINDINGS.md) |
+
+[Reproduce calculations and read the data/model status](powerbi/cases/README.md). These are practice results, not actual employer performance.
 
 ## Featured project — Financial Risk
 

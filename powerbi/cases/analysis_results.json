@@ -1,0 +1,35 @@
+{
+  "retail": {
+    "oct_nov_revenue_change": 1747.0299999999988,
+    "volume_effect_nok": 3626.915465587044,
+    "price_mix_effect_nok": -1879.8854655870366,
+    "oct_nov_profit_change": -437.369999999999,
+    "oct_nov_margin_pp": -1.538015729576081,
+    "category_lowest_margin": [
+      "Basisvarer",
+      53486.07,
+      16671.07,
+      31.168994095098032
+    ]
+  },
+  "marketing": {
+    "paid_roas": 5.478778020998603,
+    "paid_cac_nok": 201.9586010830325,
+    "A_rate": 0.04666666666666667,
+    "B_rate": 0.056666666666666664,
+    "delta_pp": 0.9999999999999996,
+    "relative_lift_pct": 21.428571428571416,
+    "p_value": 0.21600756473502797,
+    "ci_difference_pp": [
+      -0.5838000247880161,
+      2.583800024788015
+    ]
+  },
+  "operations": {
+    "baseline_undercovered_rows": 0,
+    "scenario_undercovered_rows": 2,
+    "scenario_unmet_hours": 10,
+    "baseline_excess_hours": 3200,
+    "overtime_hours": 2368
+  }
+}

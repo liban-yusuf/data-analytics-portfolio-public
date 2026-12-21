@@ -1,0 +1,4 @@
+Shift,Required,Actual,Overtime,CoveragePct,UndercoveredShifts,UnmetHours
+Day,15936,17006,820,106.71435742971887,0,0
+Evening,10698,11804,774,110.33838100579547,0,0
+Night,6218,7242,774,116.4683177870698,0,0

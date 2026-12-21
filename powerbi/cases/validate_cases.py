@@ -7,7 +7,7 @@ TEXT_COLS={'RowID','LineID','OrderID','SaleDate','Date','StoreID','ProductID','C
 BASE_MONEY={'BasePriceNOK','BaseCostNOK'}
 def load_case(folder):
     db=sqlite3.connect(':memory:')
-    for path in sorted(folder.glob('*.csv')):
+    for path in sorted(p for p in folder.glob('*.csv') if p.name.startswith(('Fact', 'Dim'))):
         with path.open(encoding='utf-8-sig',newline='') as f:
             r=csv.reader(f); header=next(r)
             kinds=['TEXT' if c in TEXT_COLS else 'REAL' if c in BASE_MONEY else 'INTEGER' for c in header]

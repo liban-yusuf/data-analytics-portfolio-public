@@ -8,6 +8,14 @@ Three new AI-assisted learning starters with synthetic datasets, independent SQL
 | [02 — Marketing performance](02-marketing-performance/) | Which channels generate conversions at an efficient attributed cost? | GA4-style KPIs, paid ROAS/CAC, funnel and experiment interpretation |
 | [03 — Staffing & operations](03-staffing-operations/) | Which units or shifts have gaps between planned capacity and actual demand? | Operational KPI reporting, variance analysis, data quality |
 
+## Verified findings and visual evidence
+
+- [Retail pricing: volume, price-mix and profit bridge](01-retail-pricing/CASE-FINDINGS.md)
+- [Marketing: paid channel efficiency and experiment uncertainty](02-marketing-performance/CASE-FINDINGS.md)
+- [Staffing: coverage, overtime and adverse scenario](03-staffing-operations/CASE-FINDINGS.md)
+
+For reproducible Python/SQLite chart previews: install `powerbi/cases/requirements.txt` and run `python3 powerbi/cases/analyze_cases.py`. These images are not Power BI screenshots.
+
 ## How to use
 1. Run `python3 powerbi/cases/validate_cases.py` from the repository root to independently load the CSVs into SQLite and check the reference totals and row integrity.
 2. Import the relevant CSVs into a **new** Power BI Desktop report. Follow the case README for relationships, measures and report layout.
