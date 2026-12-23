@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-23T11:48:44.8867380+01:00",
+  "model": "Operations",
+  "data": "synthetic",
+  "refresh": "Power BI Desktop local Analysis Services engine full refresh",
+  "totals": [
+    {
+      "[Required]": 32852,
+      "[Actual]": 36052,
+      "[Overtime]": 2368,
+      "[Absence]": 1306,
+      "[Coverage]": 1.0974065505905273,
+      "[Undercovered Shifts]": 0,
+      "[Unmet Hours]": 0,
+      "[Rows]": 1092
+    }
+  ],
+  "shifts": [
+    {
+      "FactStaffing[Shift]": "Day",
+      "[Actual]": 17006,
+      "[Required]": 15936,
+      "[Coverage]": 1.0671435742971886,
+      "[Unmet]": 0
+    },
+    {
+      "FactStaffing[Shift]": "Evening",
+      "[Actual]": 11804,
+      "[Required]": 10698,
+      "[Coverage]": 1.1033838100579547,
+      "[Unmet]": 0
+    },
+    {
+      "FactStaffing[Shift]": "Night",
+      "[Actual]": 7242,
+      "[Required]": 6218,
+      "[Coverage]": 1.164683177870698,
+      "[Unmet]": 0
+    }
+  ]
+}

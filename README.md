@@ -20,9 +20,9 @@ Each case uses synthetic data, documented KPI definitions, independent SQL check
 
 <img src="powerbi/cases/01-retail-pricing/analysis_preview.png" width="730" alt="Retail case: reproducible SQL-based analysis, rendered in Python, not a Power BI screenshot">
 
-*Retail case preview — synthetic data, independently checked calculations, Python visualisation. Power BI Desktop report validation is pending.*
+*Retail case preview — synthetic data, independently checked calculations, Python visualisation. Power BI Desktop model refresh and DAX checks passed; the image shown is still a Python preview.*
 
-[Case index, data, SQL checks and model status](powerbi/cases/README.md)
+[**Power BI Desktop projects and actual DAX verification**](powerbi/desktop-models/README.md) · [Case index, SQL checks and synthetic data](powerbi/cases/README.md)
 
 ## Technical portfolio
 
@@ -60,7 +60,7 @@ The deliberately faulty data-quality fixture is expected to fail if run separate
 ## Evidence and status
 
 - **SQL/Python**: runnable source, documented metrics, quality checks and automated tests.
-- **Power BI / DAX / Power Query**: synthetic practice datasets and SQL controls verified; model scripts prepared, Desktop refresh, measures and filters not yet verified.
+- **Power BI / DAX / Power Query**: three native PBIP projects opened and refreshed in Power BI Desktop; DAX results and selected filter contexts reconciled to SQL controls. Final visual inspection and PBIX export remain pending.
 - **Microsoft Fabric**: local reference implementation and design documentation; [Fabric learning case](https://github.com/liban-yusuf/microsoft-fabric-bank-analytics/tree/main/learning-v2) and [architecture plan](fabric/README.md). No live Fabric deployment is claimed.
 - **Commercial & digital analytics**: GA4, GTM, SEO, Excel and KPI reporting.
 

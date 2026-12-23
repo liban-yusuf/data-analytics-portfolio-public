@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-23T11:47:11.9487198+01:00",
+  "model": "Marketing",
+  "data": "synthetic",
+  "refresh": "Power BI Desktop local Analysis Services engine full refresh",
+  "totals": [
+    {
+      "[Spend]": 447540.26,
+      "[Conversions]": 6832,
+      "[Paid ROAS]": 5.478778020998603,
+      "[Paid CAC]": 201.9586010830325,
+      "[Campaign Rows]": 1092
+    }
+  ],
+  "channels": [
+    {
+      "DimChannel[Channel]": "Paid Search",
+      "[Paid ROAS]": 5.558924710031861,
+      "[Paid CAC]": 198.7756795679568,
+      "[Conversions]": 1710
+    },
+    {
+      "DimChannel[Channel]": "Paid Social",
+      "[Paid ROAS]": 5.400703298025659,
+      "[Paid CAC]": 205.15880542986426,
+      "[Conversions]": 1690
+    },
+    {
+      "DimChannel[Channel]": "Organic Search",
+      "[Paid ROAS]": null,
+      "[Paid CAC]": null,
+      "[Conversions]": 1726
+    },
+    {
+      "DimChannel[Channel]": "Email",
+      "[Paid ROAS]": null,
+      "[Paid CAC]": null,
+      "[Conversions]": 1706
+    }
+  ],
+  "experiment": [
+    {
+      "[Sessions]": 3000,
+      "[A CVR]": 0.04666666666666667,
+      "[B CVR]": 0.056666666666666664,
+      "[Difference pp]": 0.9999999999999996
+    }
+  ]
+}

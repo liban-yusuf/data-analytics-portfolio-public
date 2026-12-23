@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-12-23T11:44:40.1890397+01:00",
+  "model": "Retail",
+  "data": "synthetic",
+  "refresh": "Power BI Desktop local Analysis Services engine full refresh",
+  "totals": [
+    {
+      "[Orders]": 1500,
+      "[Units]": 6013,
+      "[Revenue NOK]": 199605.65,
+      "[Gross Profit NOK]": 67777.05,
+      "[Gross Margin]": 0.33955476711205324,
+      "[Rows]": 3683
+    }
+  ],
+  "monthly": [
+    {
+      "DimDate[YearMonth]": "2026-09",
+      "[Orders]": 496,
+      "[Revenue]": 65140.38,
+      "[Profit]": 21865.38,
+      "[Units]": 1953
+    },
+    {
+      "DimDate[YearMonth]": "2026-10",
+      "[Orders]": 494,
+      "[Revenue]": 66359.12,
+      "[Profit]": 23174.52,
+      "[Units]": 1976
+    },
+    {
+      "DimDate[YearMonth]": "2026-11",
+      "[Orders]": 510,
+      "[Revenue]": 68106.15,
+      "[Profit]": 22737.15,
+      "[Units]": 2084
+    }
+  ],
+  "stores": [
+    {
+      "DimStore[StoreName]": "Butikk A",
+      "[Orders]": 521,
+      "[Revenue]": 69280.71
+    },
+    {
+      "DimStore[StoreName]": "Butikk C",
+      "[Orders]": 472,
+      "[Revenue]": 63276.31
+    },
+    {
+      "DimStore[StoreName]": "Butikk B",
+      "[Orders]": 507,
+      "[Revenue]": 67048.63
+    }
+  ]
+}
