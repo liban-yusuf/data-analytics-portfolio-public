@@ -21,7 +21,7 @@ This portfolio groups work by business problem rather than by programming langua
 [Fabric Bank Transaction Analytics blueprint](projects/fabric-bank-analytics/README.md): proposed ingestion pipeline, Lakehouse structure, SQL transformations and Power BI report. **Design only; not deployed or tested in Fabric.**
 
 ## 6 — Power BI practice cases (December 2026)
-[Three new cases](powerbi/cases/README.md): retail pricing, marketing performance and staffing analytics with synthetic datasets, verified SQLite controls and draft TMDL/DAX models. **Reports are not yet built or tested in Power BI Desktop.**
+[Three synthetic cases](powerbi/cases/README.md): retail pricing, marketing performance and staffing analytics. [Native Desktop projects and runtime checks](powerbi/desktop-models/README.md): all three opened and refreshed in Power BI Desktop, with DAX results reconciled to independent SQL controls. **Final visual inspection, interactive clicking and PBIX export remain unverified.**
 
 ## Recommended review order
 1. Read each README's business question and conclusions.

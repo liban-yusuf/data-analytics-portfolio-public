@@ -1,7 +1,7 @@
 # Power BI — practice roadmap
 
 ## New December 2026 cases
-[Start here: retail pricing, marketing performance and staffing/operations](cases/README.md). Files include synthetic datasets, SQL checks and draft TMDL models. No completed PBIX or deployment is claimed.
+[Start here: retail pricing, marketing performance and staffing/operations](cases/README.md). [Download the three native Power BI Desktop projects and see the runtime checks](desktop-models/README.md). The models opened and refreshed in Desktop, and DAX matched independent SQL controls. Final visual inspection, interactive clicking and PBIX export remain unverified; no service deployment is claimed.
 
 ## Earlier implementation plan
 **Status: implementation plan, not a finished Power BI report.**
